@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProjectGame1 — Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hud">
+      <h1>Snake</h1>
+      <p class="meta">ProjectGame1 · Arrow keys to move · Space to restart</p>
+      <div class="stats">
+        <span id="score">Score: 0</span>
+        <span id="high">Best: 0</span>
+      </div>
+    </header>
+    <canvas id="game" width="400" height="400" aria-label="Snake game board"></canvas>
+    <p id="status" class="status" role="status"></p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
