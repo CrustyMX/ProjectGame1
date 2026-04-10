@@ -21,13 +21,26 @@ High score is stored in `localStorage` in your browser.
 
 ## GitHub
 
-This folder is its own Git repository. Create a new empty repository on GitHub, then:
+This folder is its own Git repository (branch `main`, initial commit is already done).
+
+**Option A — GitHub website:** Create a new empty repository (no README/license if you want a clean first push), then:
 
 ```bash
 cd ProjectGame1
 git remote add origin https://github.com/YOUR_USER/ProjectGame1.git
-git branch -M main
 git push -u origin main
 ```
 
-Replace `YOUR_USER` and the repo name if yours differs.
+**Option B — GitHub CLI** (`gh` installed and logged in):
+
+```bash
+cd ProjectGame1
+gh repo create ProjectGame1 --public --source=. --remote=origin --push
+```
+
+Set your commit author in this repo if needed (before pushing):
+
+```bash
+git config user.name "Your Name"
+git config user.email "you@example.com"
+```
